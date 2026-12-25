@@ -187,7 +187,7 @@ export const guides = {
       ]},
       log: { id: 'log', nav: '更新履歴', title: '更新履歴', blocks: [
         ['log', [
-          ['1.5.4', '', [
+          ['1.5.4', '2026-12-25', [
             'ボタンを「生成」ひとつに。作り直しても上書きするので、ファイルが増えないように',
             'PhysBone の設定を「まとめて直す」で直せるように',
             'ジェスチャーを名前で表示、スタイルごとの説明を追加',
@@ -431,7 +431,7 @@ export const guides = {
       ]},
       log: { id: 'log', nav: 'Changelog', title: 'Changelog', blocks: [
         ['log', [
-          ['1.5.4', '', [
+          ['1.5.4', '2026-12-25', [
             'A single Generate button that overwrites earlier output, so no extra files appear',
             'Fix All repairs the PhysBone settings',
             'Gestures shown by name, and a description for each style',
@@ -675,7 +675,7 @@ export const guides = {
       ]},
       log: { id: 'log', nav: '更新紀錄', title: '更新紀錄', blocks: [
         ['log', [
-          ['1.5.4', '', [
+          ['1.5.4', '2026-12-25', [
             '按鈕合成一顆「生成」，重做時直接覆蓋，不會多出檔案',
             'PhysBone 的設定可以用「一鍵修好」修好',
             '手勢改用名稱顯示，並加上每種風格的說明',
@@ -920,7 +920,7 @@ export const guides = {
       ]},
       log: { id: 'log', nav: '업데이트 기록', title: '업데이트 기록', blocks: [
         ['log', [
-          ['1.5.4', '', [
+          ['1.5.4', '2026-12-25', [
             '버튼을 「생성」 하나로 통합. 다시 만들어도 덮어쓰므로 파일이 늘어나지 않도록 변경',
             'PhysBone 설정을 「한 번에 고치기」로 고칠 수 있도록 추가',
             '제스처를 이름으로 표시하고 스타일별 설명 추가',
